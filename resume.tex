@@ -78,38 +78,39 @@
 \employer{Perfios (Karza Technologies)}{Oct 2022 \dash{} Present}
 \role{Senior Software Engineer}{Apr 2024 \dash{} Present}
 \begin{bl}
-  \item Cut third-party vendor spend 55\% by replacing a fixed-order chain of data sources with threshold-based switching that routes around slow or failing ones; with caching and retired infrastructure, this saved \textbf{\$700K+} since Apr 2024.
-  \item Brought incidents down from \textbf{12\dash13 a week to 2\dash3} with trend-based monitoring that automatically deprioritizes failing sources, and cut triage SLA from 3 days to 3\dash4 hours by mentoring junior and support engineers on triage.
-  \item Turned fleet-wide changes across \textbf{200+} production APIs from full redeploys into one package update by designing and rolling out a shared service framework that replaced duplicated per-API code.
-  \item Built a Redis-backed session library with distributed locks so concurrent Lambda runs share one login instead of racing to re-authenticate, eliminating \textbf{35\%} of session failures and recovering 15K\dash30K requests a day.
-  \item Designed and set up multi-region active-passive disaster recovery (Mumbai, Hyderabad) for a \textbf{5M+} requests/day fintech KYC platform at 99.9\%+ availability, built for a 40\dash45 minute switchover of databases, APIs, and gateway routing via GitLab CI/CD.
-  \item Built proxy-routing infrastructure for 120+ APIs that replaced random route selection with health-aware routing and cooldowns, raising first-attempt success from \textbf{60\dash70\% to 90\dash95\%}.
+  \item Cut third-party vendor spend 55\% across 12 flagship APIs by moving from a fixed-order source chain to threshold-based switching and caching, saving \textbf{\$200K\dash\$300K} over two years.
+  \item Made the application layer of a \textbf{7M+} requests/day fintech KYC platform failover-ready: CI/CD pipelines, package versions, and secrets switch regions with one environment change; most tests restored critical services in under 30 min.
+  \item Turned fleet-wide changes for 200+ production APIs from redeploys that could take weeks into one package update with \textbf{zero deployments} by designing and rolling out a shared framework that consolidated duplicated per-API code.
+  \item Replaced random route selection on 120+ APIs with health-aware routing and cooldowns, lifting first-attempt success from \textbf{60\dash70\% to 90\dash95\%}.
+  \item Built a Redis-backed session library with distributed locks so parallel Lambda runs share one login instead of racing to re-authenticate, reducing session failures \textbf{35\%} and recovering 15K\dash30K requests daily.
+  \item Lowered incidents from \textbf{12\dash13 a week to 2\dash3} with monitoring that re-ranks upstreams by error rate, latency, and throughput.
+  \item Mentored junior and support engineers, shrinking triage SLA from \textbf{3 days to 3\dash4 hours}; reviewed 70+ PRs.
 \end{bl}
 
 \vspace{5pt}\role{Software Engineer I}{Oct 2022 \dash{} Apr 2024}
 \begin{bl}
-  \item Rebuilt a Lambda-based integration as long-running Celery workers on AWS Fargate with Redis that keep state between jobs, \textbf{tripling throughput}; caching and rate limiting then made an external vendor unnecessary.
-  \item Led a stack-by-stack migration of \textbf{250+} KYC and utility APIs from Python 3.9 to 3.12, containerizing over 90\% for cloud and on-premises deployment with zero production rollbacks.
-  \item Reduced P99 latency from \textbf{8s to 3s} on critical legacy client-facing KYC APIs by removing redundant ingestion steps and reworking each API's registry fetch strategy.
-  \item Automated vendor billing with a usage-tracking invoicing service used across products, improving billing accuracy by \textbf{25\%}.
-  \item Shipped \textbf{30+ APIs within six months} and maintained 100+ production APIs spanning 300+ data integrations.
+  \item Re-architected a Lambda-based connector into long-running Celery workers on AWS Fargate with Redis that keep state between jobs, \textbf{tripling throughput}; retries with backoff and rate limits removed the need for an external vendor.
+  \item Led a stack-by-stack migration of \textbf{250+} KYC and utility APIs from Python 3.9 to 3.12, containerizing over 90\% for cloud and on-premises hosting without a single rollback.
+  \item Brought P99 latency down from \textbf{8s to 3s} on legacy client-facing APIs by removing redundant ingestion steps and reworking their registry fetch strategies.
+  \item Automated vendor billing with a usage-tracking invoicing service used by multiple products, improving accuracy by \textbf{25\%}.
+  \item Shipped \textbf{30+ APIs within six months} and maintained 100+ in total, covering 300+ data integrations.
 \end{bl}
 
 \employer{InTimeTec}{Mar 2021 \dash{} Sep 2022}
 \role{Software Engineer, promoted from Intern (Mar \dash{} Aug 2021)}{Aug 2021 \dash{} Sep 2022}
 \begin{bl}
-  \item Converted a manufacturing client's desktop-only .NET operations tool into an Angular web platform, expanding access from a handful of on-site staff to \textbf{\textasciitilde{}70} users, then built 6 new modules from scratch.
-  \item Owned end-to-end delivery and client communication for a 4-engineer pod, shortening deployment cycles by \textbf{44\%} with CI/CD pipelines and raising test coverage by 54\% with Karma/Jasmine suites.
+  \item Converted a manufacturing client's desktop-only .NET operations tool into an Angular web app, expanding access from a handful of on-site staff to \textbf{\textasciitilde{}70} users, and later added 6 new modules.
+  \item Owned delivery and client communication for a 4-engineer pod, shortening deployment cycles by \textbf{44\%} through CI/CD and raising test coverage by 54\% with Karma/Jasmine suites.
 \end{bl}
 
 %---------- SKILLS ----------
 \rsection{Technical Skills}
-\vspace{2pt}\begin{tabularx}{\textwidth}{@{}>{\bfseries}l@{\hspace{12pt}}X@{}}
+\vspace{2pt}\begin{tabularx}{\textwidth}{@{}l@{\hspace{12pt}}X@{}}
 Languages & \textbf{Python}, JavaScript (ES6+), SQL \\[2pt]
-Backend \& System Design & \textbf{FastAPI}, Node.js, Celery, REST APIs, Microservices, Event-Driven, Distributed Systems \\[2pt]
-Data \& Messaging & Redis, \textbf{MongoDB}, MySQL, RabbitMQ, Amazon SQS \\[2pt]
+Backend \& System Design & \textbf{FastAPI}, Node.js, Celery, REST APIs, Microservices, Event-Driven Architecture, Distributed Systems \\[2pt]
+Data \& Messaging & \textbf{Redis}, MongoDB, MySQL, RabbitMQ, Amazon SQS \\[2pt]
 Cloud \& Infrastructure & \textbf{AWS} (Lambda, Fargate, ECS, S3, CloudFormation/IaC), Docker, GitLab CI/CD \\[2pt]
-Observability, Security \& Testing & Prometheus, Grafana, AWS CloudWatch, Pytest, Playwright, Selenium, SAST, VAPT \\
+Observability \& Security & Prometheus, Grafana, AWS CloudWatch, SAST, VAPT \\
 \end{tabularx}
 
 %---------- PROJECTS ----------
@@ -120,7 +121,7 @@ Observability, Security \& Testing & Prometheus, Grafana, AWS CloudWatch, Pytest
   \lnk{https://github.com/Arihant416/quota-meter}{github.com/Arihant416/quota-meter}
 \end{tabular*}
 \begin{bl}
-  \item Engineered a per-organization quota service where one Redis Lua script atomically handles validation, idempotency, deduction, and denial logging, with all-or-nothing batches, idempotent refunds, and monthly resets without scheduled jobs.
+  \item Implemented a per-organization quota service where one Redis Lua script atomically handles validation, deduplication, deduction, and denial logging, plus all-or-nothing batches, idempotent refunds, and monthly resets with no scheduler.
   \item Load-tested 1,000 requests from 50 concurrent workers across 3 instances: \textbf{zero over-serving}; retries charged once.
 \end{bl}
 
