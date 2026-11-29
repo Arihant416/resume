@@ -80,7 +80,7 @@
 \begin{bl}
   \item Cut third-party vendor spend 55\% across 12 flagship APIs by moving from a fixed-order source chain to threshold-based switching and caching, saving \textbf{\$200K\dash\$300K} over two years.
   \item Made the application layer of a \textbf{7M+} requests/day fintech KYC platform failover-ready: CI/CD pipelines, package versions, and secrets switch regions with one environment change; most tests restored critical services in under 30 min.
-  \item Turned fleet-wide changes for 200+ production APIs from redeploys that could take weeks into one package update with \textbf{zero deployments} by designing and rolling out a shared framework that consolidated duplicated per-API code.
+  \item Turned fleet-wide changes for 200+ production APIs from stack-by-stack redeploys that could take weeks into \textbf{one pipeline run per stage} by designing and rolling out a shared framework that consolidated duplicated per-API code.
   \item Replaced random route selection on 120+ APIs with health-aware routing and cooldowns, lifting first-attempt success from \textbf{60\dash70\% to 90\dash95\%}.
   \item Built a Redis-backed session library with distributed locks so parallel Lambda runs share one login instead of racing to re-authenticate, reducing session failures \textbf{35\%} and recovering 15K\dash30K requests daily.
   \item Lowered incidents from \textbf{12\dash13 a week to 2\dash3} with monitoring that re-ranks upstreams by error rate, latency, and throughput.
